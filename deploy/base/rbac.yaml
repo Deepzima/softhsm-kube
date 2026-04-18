@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: softhsm
+  namespace: softhsm-system
+  labels:
+    app.kubernetes.io/name: softhsm-kube

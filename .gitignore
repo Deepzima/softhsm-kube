@@ -1,0 +1,38 @@
+# Build
+bin/
+dist/
+*.o
+*.so
+
+# Go
+vendor/
+
+# Docker
+.docker-build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit)
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# SoftHSM token storage (generated at runtime)
+tokens/
+softhsm2.conf.local
+
+# Helm
+charts/*/charts/
+charts/*/tmpcharts/
